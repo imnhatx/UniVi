@@ -1,0 +1,41 @@
+Univi 0.1.14 — bộ gõ Telex cho Windows 10/11 x64
+
+Univi chỉ ghép Telex tiếng Việt; không tự nhận diện hay chuyển sang tiếng Anh. Biểu tượng V ở khay hệ thống.
+Chuột phải biểu tượng để xem hướng dẫn, bật khởi động cùng Windows hoặc thoát.
+Muốn dừng bộ gõ: chọn Thoát Univi.
+
+DẤU THANH VÀ CHỮ
+s: sắc · f: huyền · r: hỏi · x: ngã · j: nặng
+Aa: â · Ee: ê · Oo: ô
+Aw: ă · Ow: ơ · Uw: ư · Dd: đ
+Z: bỏ dấu thanh của từ đang ghép, giữ nguyên dạng nguyên âm, đ/Đ và chữ hoa.
+Nếu từ không có dấu thanh, z được nhập nguyên văn.
+
+tieengs vieetj → tiếng việt
+tieengsz → tiêng
+dduwowngfz → đương
+aw → ă
+
+Chỉ ghép khi đang có từ nền hợp lệ. Các phím s f r x j w đứng riêng,
+hoặc đứng sau một từ không hợp lệ, được nhập nguyên văn.
+Lặp phím vừa ghép dấu để hoàn tác và gõ nguyên văn phần còn lại của từ.
+Ví dụ: dee → dê, deee → dee, deeepseek → deepseek. Sang từ mới, Telex tự ghép lại.
+Phím số luôn nhập số, không phải lệnh dấu.
+Backspace xóa ký tự đang thấy; có thể sửa một phần hoặc hết từ rồi gõ lại.
+Không thay đổi nội dung ô mật khẩu.
+
+s/S/w/W đứng riêng luôn giữ nguyên chữ đó. Chuỗi giống URL/mã như https://, my_var, C:\path được giữ nguyên.
+Không có phím chuyển Alt+Z hoặc overlay.
+
+Ứng dụng có tên, tiến trình, cấu hình và bộ cài riêng, không cài đè Vikey.
+Thoát Vikey/UniKey/EVKey/OpenKey trước khi mở Univi để tránh hai bộ gõ xử lý phím.
+Không lưu nội dung gõ và không gửi dữ liệu.
+
+Bản thử nghiệm cá nhân, chưa ký số. Engine kế thừa OpenKey/Vikey,
+phát hành GPL-3.0; mã nguồn đầy đủ trong Univi-0.1.14-Source.zip.
+
+
+Điều khiển máy khác:
+Khi gõ trong cửa sổ điều khiển từ xa, Univi nhường phím để bộ gõ ở máy đích ghép dấu.
+Với ứng dụng chưa nhận diện: chuột phải biểu tượng V > Nhường phím cho ứng dụng này.
+Máy nhận điều khiển vẫn dùng bộ gõ của chính máy đó.

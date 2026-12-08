@@ -1,0 +1,32 @@
+﻿tones	vi	as af ar ax aj	á à ả ã ạ
+shapes	vi	aa ee oo aw ow uw dd	â ê ô ă ơ ư đ
+sentence	vi	tieengs vieetj	tiếng việt
+partial	vi	tieengs\bg	tiếng
+partial2	vi	tieengs\b\bng	tiếng
+whole	vi	tieengs\b\b\b\b\btieengs	tiếng
+english	vi	hello world	hello world
+invalid_modifiers	vi	bw qw abcw abcws	bw qw abcw abcws
+standalone_modifiers	vi	s f r x j w	s f r x j w
+uppercase	vi	Tieengs Vieetj TIEENGS VIEETJ	Tiếng Việt TIẾNG VIỆT
+numeric	vi	2026 12345 a1 a1s	2026 12345 a1 a1s
+shifted	vi	!@#$%^&*()	!@#$%^&*()
+repeat	vi	ass aww ddd	as aw dd
+numpad	vi	a{num1} 12{num3}	a1 123
+navigation	vi	tieengs{home}{end} aw	tiếng ă
+caps	vi	{caps}tieengs{caps}	TIẾNG
+always_telex	vi	as as	á á
+tone_reset	vi	asz	a
+orchestrator_bang	vi	orchestrator!	ỏchestrator!
+deepseek_question	vi	deeepseek?	deepseek?
+orchestrator_at	vi	orchestrator@	ỏchestrator@
+viet_bang	vi	Xin chaof!	Xin chào!
+literal_vowel_undo	vi	dee deee deeers deeepseek	dê dee deers deepseek
+literal_word_case	vi	DEEEPSEEK tieengs	DEEPSEEK tiếng
+literal_backspace	vi	deee\bs deee \bs	des dees
+literal_z	vi	aasszs theseezs deeepz	âszs thees deepz
+tone_only_z	vi	tieengsz dduwowngfz awxz eez tieengszz tieengszs	tiêng đương ă êz tiêngz tiếng
+punctuation_compose	vi	deeepseek.tieengs,chaof>vieetj	deepseek.tiếng,chào>việt
+accent_replacement	vi	uowo thurfww	uô thùw
+vietnamese_double_o	vi	thooongf	thoòng
+focus_notification	vi	tiee{flushfocus}ngs	tiếng
+

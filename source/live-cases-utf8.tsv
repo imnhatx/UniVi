@@ -1,0 +1,18 @@
+tones	vi	as af ar ax aj	á à ả ã ạ
+shapes	vi	aa ee oo aw ow uw dd	â ê ô ă ơ ư đ
+sentence	vi	tieengs vieetj	tiếng việt
+partial	vi	tieengs\bg	tiếng
+partial2	vi	tieengs\b\bng	tiếng
+whole	vi	tieengs\b\b\b\b\btieengs	tiếng
+english	vi	hello world	hello world
+invalid_modifiers	vi	bw qw abcw abcws	bw qw abcw abcws
+standalone_modifiers	vi	s f r x j w	s f r x j w
+uppercase	vi	Tieengs Vieetj TIEENGS VIEETJ	Tiếng Việt TIẾNG VIỆT
+numeric	vi	2026 12345 a1 a1s	2026 12345 a1 a1s
+shifted	vi	!@#$%^&*()	!@#$%^&*()
+repeat	vi	ass aww ddd	as aw dd
+numpad	vi	a{num1} 12{num3}	a1 123
+navigation	vi	tieengs{home}{end} aw	tiếng ă
+caps	vi	{caps}tieengs{caps}	TIẾNG
+always_telex	vi	as as	á á
+tone_reset	vi	asz	a
