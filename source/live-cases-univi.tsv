@@ -22,7 +22,10 @@ orchestrator_at	vi	orchestrator@	ỏchestrator@
 viet_bang	vi	Xin chaof!	Xin chào!
 literal_vowel_undo	vi	dee deee deeers deeepseek	dê dee deers deepseek
 literal_word_case	vi	DEEEPSEEK tieengs	DEEPSEEK tiếng
-literal_backspace	vi	deee\bs deee \bs	des dees
+literal_backspace	vi	deee\bs deee \bs	dé dees
+literal_backspace_after_space	vi	deee \b\bs	dé
+literal_backspace_after_punctuation	vi	deee,\b\bs	dé
+literal_retype_after_overshoot	vi	chaoff\bf aww\bw ddd\bd	chào ă đ
 literal_z	vi	aasszs theseezs deeepz	âszs thees deepz
 tone_only_z	vi	tieengsz dduwowngfz awxz eez tieengszz tieengszs	tiêng đương ă êz tiêngz tiếng
 punctuation_compose	vi	deeepseek.tieengs,chaof>vieetj	deepseek.tiếng,chào>việt

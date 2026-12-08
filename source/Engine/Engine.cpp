@@ -2327,6 +2327,7 @@ void vKeyHandleEvent(const vKeyEvent& event,
                 restoreLastTypingState();
             }
         } else {
+            const bool wasLiteral = _literalWord;
             if (_stateIndex > 0) {
                 _stateIndex--;
                 while (_asDropN > 0 && _stateIndex < _asDropPos[_asDropN - 1]) _asDropN--;
@@ -2347,7 +2348,12 @@ void vKeyHandleEvent(const vKeyEvent& event,
                     _longWordHelper.pop_back();
                     _index++;
                 }
-                if (vCheckSpelling && !_literalWord)
+                if (wasLiteral) {
+                    // Backspace is editing the word, so Telex can use the letters still on screen.
+                    _literalWord = false;
+                    if (_longWordHelper.empty()) _statesLost = !asResyncStates();
+                }
+                if (vCheckSpelling)
                     checkSpelling();
             }
             hBPC = 0;
@@ -2357,7 +2363,7 @@ void vKeyHandleEvent(const vKeyEvent& event,
                 startNewSession();
                 _specialChar.clear();
                 restoreLastTypingState();
-            } else if (!_literalWord) {
+            } else if (!wasLiteral) {
                 checkGrammar(1);
             }
         }

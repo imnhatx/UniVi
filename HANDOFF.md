@@ -1,5 +1,11 @@
 # UniVi 0.1.14
 
+## Gõ lại dấu sau Backspace ngày 2026-12-08
+
+- Khi lặp phím Telex khiến UniVi giữ nguyên chữ, xóa một chữ trong từ bằng Backspace sẽ cho phép ghép dấu trở lại. Ví dụ `chaoff` hiện `chaof`, xóa chữ `f` rồi gõ lại `f` sẽ được `chào`. Nếu đã gõ dấu cách hoặc dấu câu, xóa qua dấu đó rồi xóa chữ cần sửa.
+- Build Windows thành công, cả 7 bộ kiểm đạt, gồm 312/312 ca ghép dấu và 53 kiểm tra mã nguồn. Bản cài đạt 39/39 ca gõ qua hook Windows, bao gồm trường hợp gõ lố và xóa sau dấu cách hoặc dấu câu. Các ca kiểm thử trong phiên UniPC Remote thật vẫn chờ môi trường tương ứng.
+- Bản mới đang chạy từ `%LOCALAPPDATA%\Programs\UniVNI\UniVNI.exe`, SHA-256 `754C2297F4B2EB6FDFB0FAB49CC7D98BB72B568987C3D9B685FC386FE0D85177`. Bản trước được lưu cùng checkpoint của đợt sửa để hoàn tác. Mốc này đồng bộ mã nguồn lên nhánh `main` của [UniVi](https://github.com/imnhatx/UniVi). Bộ cài cho bản sửa này chưa được đóng gói.
+
 ## Bản mã nguồn công khai ngày 2026-12-08
 
 - [UniVi](https://github.com/imnhatx/UniVi) công khai bản mã nguồn đã kiểm tra, kèm các tài liệu dành cho người dùng và người build ứng dụng. Lịch sử làm việc ban đầu được lưu trong kho riêng tư.

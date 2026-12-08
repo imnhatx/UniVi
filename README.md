@@ -4,7 +4,7 @@ UniVi là bộ gõ tiếng Việt dành cho Windows 10 và 11 bản 64 bit. Bạ
 
 ## Viết tiếng Việt và tiếng Anh trong cùng một câu
 
-Có lúc bạn đang viết tiếng Việt thì cần chèn một tên riêng hay một từ tiếng Anh. Chẳng hạn, khi bắt đầu gõ *deepseek*, `dee` có thể thành `dê`. Bấm thêm `e` một lần để lấy lại `dee`, rồi gõ tiếp cho hết từ. Sang từ kế tiếp, UniVi lại ghép dấu tiếng Việt như thường. Bạn có thể tiếp tục viết mà không phải đổi cả bộ gõ chỉ vì một từ.
+Có lúc bạn đang viết tiếng Việt thì cần chèn một tên riêng hay một từ tiếng Anh. Chẳng hạn, khi bắt đầu gõ *deepseek*, `dee` có thể thành `dê`. Bấm thêm `e` một lần để lấy lại `dee`, rồi gõ tiếp cho hết từ. Sang từ kế tiếp, UniVi lại ghép dấu tiếng Việt như thường. Nếu lỡ bấm thêm phím dấu, bạn có thể xóa chữ thừa bằng Backspace rồi gõ lại dấu ngay trong từ đó.
 
 Đường dẫn, địa chỉ web và những đoạn như `my_var` cũng được giữ nguyên khi UniVi nhận ra dạng của chúng. Điều này giúp bạn chèn một đường dẫn vào giữa câu mà ít phải quay lại sửa ký tự.
 
